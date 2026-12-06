@@ -1,0 +1,19 @@
+{
+  "name": "basket-bazar/backend-api",
+  "description": "Basket Bazaar Official Supermarket Website - CodeIgniter 4 REST API Backend (Group 59)",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": "^8.1",
+    "codeigniter4/framework": "^4.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/",
+      "Config\\": "app/Config/"
+    }
+  },
+  "scripts": {
+    "serve": "php -S localhost:8080 -t public"
+  }
+}
