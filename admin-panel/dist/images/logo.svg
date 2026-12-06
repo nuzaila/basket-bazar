@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="96" fill="#0d1824"/>
+  <path d="M36 62h18l10 42h46l8-28H64" fill="none" stroke="#76c424" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M108 62c18-10 34 0 34 15 0 11-11 16-24 16h12c16 0 28 7 28 19 0 13-14 21-34 21H72" fill="none" stroke="#ffffff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116 56c8-14 22-18 32-12-4 12-16 20-32 12z" fill="#76c424"/>
+  <circle cx="72" cy="116" r="7" fill="#ffffff"/>
+  <circle cx="106" cy="116" r="7" fill="#ffffff"/>
+  <text x="100" y="149" text-anchor="middle" font-family="Arial,sans-serif" font-weight="800" font-size="16" fill="#76c424" letter-spacing="0.5">BASKET BAZAAR</text>
+  <rect x="28" y="157" width="144" height="14" rx="7" fill="#ffffff"/>
+  <text x="100" y="167.5" text-anchor="middle" font-family="Arial,sans-serif" font-weight="700" font-size="8.5" fill="#0d1824">TRUST IN EVERY BASKET</text>
+</svg>
